@@ -53,3 +53,13 @@ jspm_packages/
 
 # Aider AI Chat
 .aider*
+
+# Local backups and generated files
+dashboard_hub_backup_*/
+*.bak
+*.backup-*
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
